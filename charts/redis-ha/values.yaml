@@ -89,7 +89,7 @@ haproxy:
   image:
     # registry: ""
     repository: haproxy
-    tag: 3.4.8
+    tag: 3.4.9
     pullPolicy: IfNotPresent
 
   ## Custom labels for the haproxy pod
