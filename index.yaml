@@ -903,6 +903,16 @@ entries:
     version: 0.1.0
   mautrix-telegram:
   - apiVersion: v2
+    appVersion: v0.2612.0
+    created: "2026-12-16T17:05:51.691524238Z"
+    description: A Matrix-Telegram puppeting bridge
+    digest: 75791e6e83036be106454c135b5b79d1808ed939ffbfc6026f409adc7f3ea805
+    name: mautrix-telegram
+    type: application
+    urls:
+    - https://github.com/tamcore/charts/releases/download/mautrix-telegram-0.7.0/mautrix-telegram-0.7.0.tgz
+    version: 0.7.0
+  - apiVersion: v2
     appVersion: v0.2611.0
     created: "2026-11-17T01:55:52.981057296Z"
     description: A Matrix-Telegram puppeting bridge
@@ -3734,4 +3744,4 @@ entries:
     urls:
     - https://github.com/tamcore/charts/releases/download/vacuula-0.1.0/vacuula-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-16T17:05:25.939098981Z"
+generated: "2026-12-16T17:05:51.692201386Z"
