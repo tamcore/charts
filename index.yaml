@@ -622,6 +622,16 @@ entries:
     version: 0.0.1
   mautrix-meta:
   - apiVersion: v2
+    appVersion: v0.2612.0
+    created: "2026-12-16T17:05:25.938523844Z"
+    description: A Matrix-Facebook Messenger and Instagram DM puppeting bridge.
+    digest: 608fa97d13b98f6e6eb2a4f531643d0ba05e019c86c46997df7843277314a0ac
+    name: mautrix-meta
+    type: application
+    urls:
+    - https://github.com/tamcore/charts/releases/download/mautrix-meta-0.17.0/mautrix-meta-0.17.0.tgz
+    version: 0.17.0
+  - apiVersion: v2
     appVersion: v0.2611.0
     created: "2026-11-17T01:55:10.417714933Z"
     description: A Matrix-Facebook Messenger and Instagram DM puppeting bridge.
@@ -3724,4 +3734,4 @@ entries:
     urls:
     - https://github.com/tamcore/charts/releases/download/vacuula-0.1.0/vacuula-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-13T21:24:57.442764887Z"
+generated: "2026-12-16T17:05:25.939098981Z"
