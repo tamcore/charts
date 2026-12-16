@@ -974,6 +974,16 @@ entries:
     version: 0.1.0
   mautrix-whatsapp:
   - apiVersion: v2
+    appVersion: v0.2612.0
+    created: "2026-12-16T17:06:47.950569675Z"
+    description: A Matrix-WhatsApp puppeting bridge
+    digest: e6302923f56c6048e788ffd7eb0cc827efa553487f6bfbd711d1e70f03bc6666
+    name: mautrix-whatsapp
+    type: application
+    urls:
+    - https://github.com/tamcore/charts/releases/download/mautrix-whatsapp-0.24.0/mautrix-whatsapp-0.24.0.tgz
+    version: 0.24.0
+  - apiVersion: v2
     appVersion: v0.2611.0
     created: "2026-11-17T01:55:31.524926325Z"
     description: A Matrix-WhatsApp puppeting bridge
@@ -3744,4 +3754,4 @@ entries:
     urls:
     - https://github.com/tamcore/charts/releases/download/vacuula-0.1.0/vacuula-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-16T17:05:51.692201386Z"
+generated: "2026-12-16T17:06:47.951145396Z"
