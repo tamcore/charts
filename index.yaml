@@ -1559,6 +1559,27 @@ entries:
     version: 1.0.0
   redis-ha:
   - apiVersion: v2
+    appVersion: 8.12.2
+    created: "2026-12-19T17:04:24.955859436Z"
+    description: This Helm chart provides a highly available Redis implementation
+      with a master/slave configuration and uses Sentinel sidecars for failover management
+    digest: cde46add162ce446a2d04da669645ee962ca298e4b7af4ea2d3e67e48678fedf
+    home: http://redis.io/
+    icon: https://upload.wikimedia.org/wikipedia/en/thumb/6/6b/Redis_Logo.svg/1200px-Redis_Logo.svg.png
+    keywords:
+    - redis
+    - keyvalue
+    - database
+    name: redis-ha
+    sources:
+    - https://redis.io/download
+    - https://github.com/tamcore/charts/blob/master/charts/redis-ha
+    - https://github.com/oliver006/redis_exporter
+    type: application
+    urls:
+    - https://github.com/tamcore/charts/releases/download/redis-ha-6.6.5/redis-ha-6.6.5.tgz
+    version: 6.6.5
+  - apiVersion: v2
     appVersion: 8.12.0
     created: "2026-12-19T12:00:10.097418394Z"
     description: This Helm chart provides a highly available Redis implementation
@@ -3775,4 +3796,4 @@ entries:
     urls:
     - https://github.com/tamcore/charts/releases/download/vacuula-0.1.0/vacuula-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-19T12:00:10.097702238Z"
+generated: "2026-12-19T17:04:24.956250315Z"
