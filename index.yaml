@@ -205,6 +205,17 @@ entries:
     version: 0.1.0
   ha-eufy-sdk-bridge:
   - apiVersion: v2
+    appVersion: 0.11.0
+    created: "2027-01-01T23:31:11.878051959Z"
+    description: Daemon that logs into eufy once and exposes the eufy-sdk over WebSocket
+      + HTTP, with go2rtc bundled for RTSP/WebRTC/MSE/HLS camera streams.
+    digest: 2caf8154b998b83232a59a61f24bc02bb3e97f18445cc1ed52b4afb5607ef8b5
+    name: ha-eufy-sdk-bridge
+    type: application
+    urls:
+    - https://github.com/tamcore/charts/releases/download/ha-eufy-sdk-bridge-1.10.0/ha-eufy-sdk-bridge-1.10.0.tgz
+    version: 1.10.0
+  - apiVersion: v2
     appVersion: 0.10.0
     created: "2026-12-28T16:10:11.404277819Z"
     description: Daemon that logs into eufy once and exposes the eufy-sdk over WebSocket
@@ -3881,4 +3892,4 @@ entries:
     urls:
     - https://github.com/tamcore/charts/releases/download/vacuula-0.1.0/vacuula-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-30T14:11:43.192171223Z"
+generated: "2027-01-01T23:31:11.878480882Z"
